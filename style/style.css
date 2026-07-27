@@ -1,0 +1,108 @@
+body {
+  background-color: #D7F5DC;
+  background-attachment: fixed;
+  margin: 0px;
+  overflow-x: hidden;
+}
+body .container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0px 40px;
+}
+body .container header {
+  display: flex;
+  justify-content: space-between;
+}
+body .container header h3 {
+  font-size: 19px;
+}
+body .container header .AGENCY {
+  color: #FF8345;
+}
+body .container header .buttonul {
+  display: flex;
+  align-items: center;
+  gap: 34.39px;
+}
+body .container header .buttonul ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+body .container header .buttonul .Login {
+  width: 106px;
+  height: 50px;
+  border-color: #20B15A;
+  background-color: #D7F5DC;
+  border-radius: 7px;
+  border-width: 3px;
+  transition: all 3s;
+}
+body .container header .buttonul .Login:hover {
+  background-color: #20B15A;
+  color: #D7F5DC;
+  transition: all 0.5s;
+}
+body .container header .buttonul .Register {
+  width: 106px;
+  height: 50px;
+  border-color: #20B15A;
+  background-color: #20B15A;
+  border-radius: 7px;
+  border-width: 1px;
+  transition: all 3s;
+}
+body .container header .buttonul .Register:hover {
+  background-color: #D7F5DC;
+  color: #20B15A;
+  transition: all 0.5s;
+}
+body .container section {
+  display: flex;
+  justify-content: space-between;
+}
+body .container section .section1 {
+  padding-top: 90px;
+}
+body .container section .section1 h1 {
+  width: 500px;
+  height: 150px;
+  font-size: 50px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+body .container section .section1 p {
+  width: 350px;
+  padding-top: 50px;
+}
+body .container section .section1 .GetStarted {
+  width: 200px;
+  height: 79px;
+  border-color: #20B15A;
+  background-color: #20B15A;
+  border-radius: 7px;
+  border-width: 3px;
+  color: aliceblue;
+  transition: all 3s;
+}
+body .container section .section1 .GetStarted:hover {
+  background-color: white;
+  color: #20B15A;
+  transition: all 3s;
+}
+body .container section .section1 .img {
+  display: flex;
+}
+body .boxfooter {
+  width: 100%;
+  background-color: aliceblue;
+}
+body .boxfooter footer {
+  height: 110px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/*# sourceMappingURL=style.css.map */
